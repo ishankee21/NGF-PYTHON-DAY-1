@@ -1,5 +1,8 @@
-#improve greeting and add context
+# Improve greeting and add context
+
 def main():
-   print("Hello From NGF Day 1!")
-   if _name_ == "_main_":
-  main()
+    print("Hello From NGF Day 1!")
+
+
+if __name__ == "__main__":
+    main()
