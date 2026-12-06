@@ -1,0 +1,13 @@
+order_id,customer_name,order_date,category,quantity,unit_price,status
+2001,Aarav,2026-01-04,Electronics,1,15000,Delivered
+2002,Diya,2026-01-09,Books,3,450,Delivered
+2003,Kabir,2026-01-17,Home,2,1800,Pending
+2004,Meera,2026-02-02,Electronics,1,22000,Delivered
+2005,Aarav,2026-02-11,Books,5,300,Delivered
+2006,Ishita,2026-02-19,Clothing,2,1200,Cancelled
+2007,Kabir,2026-03-03,Home,1,3500,Delivered
+2008,Diya,2026-03-12,Clothing,3,950,Delivered
+2009,Meera,2026-03-21,Books,4,500,Pending
+2010,Ishita,2026-04-05,Electronics,1,17500,Delivered
+2011,Aarav,2026-04-14,Home,2,2400,Delivered
+2012,Kabir,2026-04-23,Clothing,4,800,Pending
